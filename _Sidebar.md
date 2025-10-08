@@ -1,1 +1,1 @@
-[IslandManager](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/IslandManager)
+* [IslandManager](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/IslandManager)
