@@ -1,4 +1,4 @@
 Welcome to the SkyblockCore wiki!
 
 ## Content
-https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/IslandManager
+* [IslandManager Guides](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/IslandManager)
