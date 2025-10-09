@@ -2,65 +2,99 @@
 
 ## Overview
 
-The SkyblockCore plugin includes various commands for players and staff to interact with the economy, bank, islands, and other features. Commands are divided into player commands and staff commands.
+Welcome to the SkyblockCore Commands Guide! This page explains all the commands available in the plugin. Commands help you manage your island, bank, money, and more. Some commands are for players like you, and some are only for staff.
 
 ## Player Commands
 
-### BankCommand (/bank)
+These commands can be used by regular players to play the game.
 
-Opens the bank menu for players to manage their bank accounts, loans, and transactions.
+### /bank
+Opens your personal bank menu where you can:
+- Check your bank balance
+- Deposit or withdraw money
+- Take out loans
+- View your transaction history
 
-- **Usage**: `/bank`
-- **Permission**: `player.bank.cmd`
-- **Description**: Sends a form (BankMenu) to the player for bank operations.
+**How to use**: Just type `/bank` in chat.
 
-### IslandCommand (/island)
+### /island
+Manage your skyblock island. This command has many options:
+- `/island create` - Create a new island (choose from different types like Beach or Desert)
+- `/island home` - Go back to your island
+- `/island settings` - Change island settings like weather or visit permissions
+- `/island partner add <player>` - Invite someone to be your island partner
+- `/island partner remove <player>` - Remove a partner
+- `/island ban <player>` - Ban someone from visiting your island
+- `/island unban <player>` - Unban a player
+- `/island kick <player>` - Kick someone off your island right now
 
-Manages player islands, including creation, settings, and partner management.
+**How to use**: Type `/island` followed by what you want to do.
 
-- **Usage**: `/island [subcommand]`
-- **Permission**: `player.island.cmd`
-- **Subcommands**: create, home, settings, etc.
+### /hub
+Teleport back to the main hub area of the server.
 
-### Other Player Commands
+**How to use**: `/hub`
 
-- `/hub`: Teleport to hub.
-- `/join`: Join the server.
-- `/topbank`: View top bank balances.
-- `/topmoney`: View top money balances.
-- `/visit <player>`: Visit another player's island.
-- `/weather`: Change weather settings.
+### /join
+Join the skyblock world if you're not already in it.
+
+**How to use**: `/join`
+
+### /topbank
+See a list of players with the highest bank balances.
+
+**How to use**: `/topbank`
+
+### /topmoney
+See a list of players with the most money in their wallet.
+
+**How to use**: `/topmoney`
+
+### /visit <player name>
+Visit another player's island (if they allow visits).
+
+**How to use**: `/visit Steve` (replace Steve with the player's name)
+
+### /weather
+Change the weather on your island (sunny, rainy, etc.).
+
+**How to use**: `/weather`
 
 ## Staff Commands
 
-### EconomyCommand (/eco)
+These commands are only for server staff and admins.
 
-Staff command to manage player economies.
+### /eco (Economy Management)
+Staff can manage player money with this command.
 
-- **Usage**: `/eco <subcommand> [args]`
-- **Permission**: `staff.economy.cmd`
-- **Subcommands**:
-  - `balance [player]`: Check balance (self or other).
-  - `give <player> <amount>`: Give money to player.
-  - `take <player> <amount>`: Take money from player.
-  - `set <player> <amount>`: Set player's money.
-  - `help`: Show help.
+- `/eco balance` - Check your own money
+- `/eco balance <player>` - Check another player's money
+- `/eco give <player> <amount>` - Give money to a player
+- `/eco take <player> <amount>` - Take money from a player
+- `/eco set <player> <amount>` - Set a player's money to a specific amount
+- `/eco help` - Show help for this command
 
-### MultiWorld (/mw)
+**How to use**: Only staff can use this. Example: `/eco give Steve 1000`
 
-Manage worlds (staff only).
+### /mw (MultiWorld)
+Manage different worlds on the server. (Staff only)
 
-## Usage from Other Plugins
+## Tips for Players
+
+- Always check your permissions - some commands might not work if you don't have the right rank.
+- Use `/island` help to see all island options.
+- Be careful with loans - you have to pay them back!
+- Respect other players' islands when visiting.
+
+## For Developers
 
 Commands are registered automatically. To add custom commands, extend the Command class and register in your plugin.
-
-## Important Notes
 
 - Commands use PocketMine's command system.
 - Permissions are defined in plugin.yml.
 - Messages are localized via API::getMessage().
 
-## Examples
+## Examples (Developer)
 
 ```php
 // Bank command usage
