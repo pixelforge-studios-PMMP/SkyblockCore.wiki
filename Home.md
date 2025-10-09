@@ -1,5 +1,8 @@
 Welcome to the SkyblockCore wiki!
 
 ## Content
-* [Requirement Plugins\Verions](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/Requirements)
+* [Requirement Plugins, Verions](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/Requirements)
+* [Commands Guides](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/Commands)
+* [EconomyManager Guides](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/EconomyManager)
 * [IslandManager Guides](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/IslandManager)
+* [BankManager Guides](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/BankManager)
