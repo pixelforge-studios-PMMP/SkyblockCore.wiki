@@ -2,3 +2,4 @@
 - [libasynql ^4.0](https://poggit.pmmp.io/p/libasynql)
 - [Customies ^1.4](https://poggit.pmmp.io/r/253427/Customies_dev-64.phar)
 - [InvMenu  ^4.7](https://poggit.pmmp.io/r/258919/InvMenu_dev-208.phar)
+- [PathFinder ^0.03](https://poggit.pmmp.io/r/258952/pathfinder_dev-5.phars)
