@@ -79,6 +79,16 @@ Staff can manage player money with this command.
 ### /mw (MultiWorld)
 Manage different worlds on the server. (Staff only)
 
+### /set (Set Entity Spawn)
+Set spawn points for different entities in the world. (Staff only)
+
+- `/set <entity>` - Set a spawn point for the specified entity at your current location
+- Available entities: zombie, creeper, skeleton, spider, pig, sheep, cow, chicken
+
+**How to use**: Stand where you want the spawn point and type `/set zombie` (replace zombie with any available entity)
+
+**Example**: `/set creeper` - Sets a creeper spawn point at your location
+
 ## Tips for Players
 
 - Always check your permissions - some commands might not work if you don't have the right rank.
@@ -108,4 +118,4 @@ $this->handleGive($sender, $args);
 
 - Package: `Biswajit\Core\Commands`
 - Author: Biswajit
-- Version: 1.0.0
+- Version: 0.1.2+
