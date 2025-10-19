@@ -3,3 +3,4 @@
 * [EconomyManager Guides](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/EconomyManager)
 * [IslandManager Guides](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/IslandManager)
 * [BankManager Guides](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/BankManager)
+* [WebHookManager Guides](https://github.com/pixelforge-studios-PMMP/SkyblockCore/wiki/WebHookManager-Guides)
