@@ -89,6 +89,36 @@ Set spawn points for different entities in the world. (Staff only)
 
 **Example**: `/set creeper` - Sets a creeper spawn point at your location
 
+### /setrank (Set Player Rank)
+Set a player's rank, optionally with a duration for temporary ranks. (Staff only)
+
+- `/setrank <player> <rank>` - Set a permanent rank for a player
+- `/setrank <player> <rank> <duration>` - Set a temporary rank for a player (e.g., 1d, 2h, 30m)
+
+**How to use**: Only staff can use this. Requires "staff.rank.cmd" permission.
+
+**Examples**:
+- `/setrank Steve VIP` - Sets Steve's rank to VIP permanently
+- `/setrank Steve Premium 1d` - Sets Steve's rank to Premium for 1 day
+
+### /gems (Manage Player Gems)
+Manage player gems currency. Gems are a special currency in the game. (Staff only)
+
+- `/gems balance` - Check your own gems balance
+- `/gems balance <player>` - Check another player's gems balance
+- `/gems give <player> <amount>` - Give gems to a player
+- `/gems take <player> <amount>` - Take gems from a player
+- `/gems set <player> <amount>` - Set a player's gems to a specific amount
+- `/gems help` - Show help for this command
+
+**How to use**: Only staff can use this. Requires "staff.economy.cmd" permission.
+
+**Examples**:
+- `/gems balance` - Check your gems
+- `/gems give Steve 100` - Give 100 gems to Steve
+- `/gems take Steve 50` - Take 50 gems from Steve
+- `/gems set Steve 500` - Set Steve's gems to 500
+
 ## Tips for Players
 
 - Always check your permissions - some commands might not work if you don't have the right rank.
@@ -118,4 +148,4 @@ $this->handleGive($sender, $args);
 
 - Package: `Biswajit\Core\Commands`
 - Author: Biswajit
-- Version: 0.1.2+
+- Version: 1.0.0
