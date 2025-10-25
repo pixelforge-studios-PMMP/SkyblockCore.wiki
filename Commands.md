@@ -60,6 +60,41 @@ Change the weather on your island (sunny, rainy, etc.).
 
 **How to use**: `/weather`
 
+### /fly <on/off>
+Toggle flying mode on your island.
+
+**How to use**: `/fly on` to enable flying, `/fly off` to disable. Requires "player.fly.cmd" permission. Cannot be used in the hub world.
+
+**Examples**:
+- `/fly on` - Enables flying
+- `/fly off` - Disables flying
+
+### /emojis
+Open the emojis menu to select and use emojis in chat.
+
+**How to use**: `/emojis` - Opens the emojis form. Requires "emoji.chat" permission.
+
+### Trading
+Trade items with other players using the trade system.
+
+**How to access**: Right-click on another player or use the trade menu in the player menu. Trade requests expire after 60 seconds if not accepted.
+
+**Features**:
+- Send trade requests to other players
+- Exchange items securely through a trade interface
+- Trade requests are managed automatically and expire if not responded to
+
+### Crafting
+Craft custom items using recipes in the crafting table.
+
+**How to access**: Interact with a crafting table on your island to open the crafting menu.
+
+**Features**:
+- Use the workbench to craft items from recipes
+- Recipes are stored in the plugin's data folder
+- Items are automatically given to your inventory or dropped if full
+- Supports custom recipes defined by server staff
+
 ## Staff Commands
 
 These commands are only for server staff and admins.
@@ -148,4 +183,4 @@ $this->handleGive($sender, $args);
 
 - Package: `Biswajit\Core\Commands`
 - Author: Biswajit
-- Version: 1.0.0
+- Version: 0.1.6
